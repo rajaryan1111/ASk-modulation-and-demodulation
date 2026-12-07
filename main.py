@@ -17,7 +17,7 @@ TB = 0.010                  # seconds/bit; FC*TB = 20 cycles/bit
 SAMPLES_PER_BIT = int(FS * TB)
 AMPLITUDE = 1.0              # carrier peak amplitude for a transmitted 1
 DEMO_BITS = 16
-DEMO_SNR_DB = 12.0
+DEMO_SNR_DB = -4.0  # Higher-noise live demonstration
 BER_BITS = 100_000
 SNR_DB_VALUES = np.array([-4, -2, 0, 2, 4, 6, 8, 10, 12], dtype=float)
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
