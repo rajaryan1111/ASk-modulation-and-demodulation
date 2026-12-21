@@ -1,5 +1,8 @@
 # ASK Modulation and Demodulation Using Python
 
+**[Developer portfolio](https://raj-aryan-portfolio-nine.vercel.app/)** · Reproduce the simulation locally using the instructions below; no public hosted demo is verified.
+
+
 A complete AAT Part 2 Digital Communication lab project implementing binary Amplitude Shift Keying (ASK) with On-Off Keying (OOK), coherent detection, AWGN, and simulated BER analysis.
 
 ## Requirements
