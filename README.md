@@ -48,7 +48,7 @@ The generated figures and CSV will appear in the session's `output/` folder.
 - Samples per bit: 400
 - Carrier amplitude: 1 (peak)
 - Modulation: binary OOK ASK, bit 1 transmits the carrier and bit 0 transmits zero
-- Demo sequence: 16 bits at 12 dB Eb/N0
+- Demo sequence: 16 bits at -4 dB Eb/N0
 - BER sweep: 100,000 random bits at each Eb/N0 from −4 dB through 12 dB
 
 ## Files
@@ -62,3 +62,7 @@ The generated figures and CSV will appear in the session's `output/` folder.
 ## Reproducibility and interpretation
 
 The short waveform demonstration and the BER experiment are separate runs. BER values in the CSV and report are measured error counts divided by 100,000 bits for each SNR point. A zero count is reported as BER = 0; on a logarithmic plot it is shown at a labeled display floor and is never reported as a nonzero measurement. For small error counts, results naturally vary if the seed or bit count changes.
+
+## Regression tests
+
+Run `python -m unittest discover -s tests -v` from the repository root after installing dependencies. The tests check noiseless bit recovery and theoretical BER without running the full simulation or overwriting generated plots.
